@@ -1,6 +1,7 @@
 #include "pico/stdlib.h"
 #include "hardware/gpio.h"
 #include "hardware/structs/sio.h"
+#include <stdio.h>
 
 // GPIO 0-7: D0-D7 (bidirectional data bus)
 // GPIO 8-12: A0-A4 (address bus, output)
